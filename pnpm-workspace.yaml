@@ -3,7 +3,8 @@ overrides:
   svgo@>=4.0.0 <4.1.0: '>=4.1.0'
   js-yaml@>=4.0.0 <4.3.2: '>=4.3.2'
   devalue@<5.9.1: ^5.9.1
-  undici@>=8.0.0 <8.10.2: ^8.10.2
+  undici@>=8.0.0 <8.12.2: ^8.12.2
+  minimatch@>=10.0.0 <11.0.1: ^11.0.1
 
 allowBuilds:
   '@jasikpark/astro-svg-loader': true
